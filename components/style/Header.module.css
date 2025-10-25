@@ -1,0 +1,82 @@
+/* Navbar Container */
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: blueviolet;
+    color: white;
+    position: relative;
+    z-index: 1000; /* Ensures navbar is on top */
+}
+
+/* Logo / Heading */
+.heading {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Navigation Menu */
+.ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: color 0.3s ease-in-out;
+}
+
+.ul li a:hover {
+    color: rgb(180, 155, 220);
+}
+
+/* Hamburger Menu */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+    z-index: 1100; /* Ensures hamburger is above everything */
+}
+
+.hamburger span {
+    display: block;
+    width: 30px;
+    height: 3px;
+    background-color: white;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 20px;
+        background: blueviolet;
+        width: 200px;
+        text-align: center;
+        border-radius: 8px;
+        padding: 10px;
+        z-index: 1200; /* Ensures the menu is always visible */
+        box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .ul.showMenu {
+        display: flex;
+    }
+
+    .ul li {
+        padding: 10px 0;
+    }
+}

@@ -1,0 +1,145 @@
+/* General Page Styling */
+.heading {
+    text-align: center;
+    font-size: 36px;
+    font-weight: bold;
+    color: blueviolet;
+    margin-bottom: 20px;
+}
+
+/* Container Layout */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 20px;
+}
+
+/* Left Section - Personal Info */
+.background {
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+.background ul {
+    list-style: none;
+    padding: 0;
+}
+
+.background li {
+    font-size: 18px;
+    margin: 12px 0;
+    display: flex;
+    align-items: center;
+}
+
+.quest {
+    font-weight: bold;
+    margin-right: 10px;
+    color: blueviolet;
+}
+
+.quest i {
+    margin-right: 8px;
+}
+
+/* Right Section - Education & Experience */
+.educationlist {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+.education {
+    font-size: 24px;
+    font-weight: bold;
+    color: blueviolet;
+    margin-bottom: 15px;
+}
+
+.educationlist li {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* Experience Section */
+.experience {
+    margin-top: 20px;
+}
+
+.experience ul {
+    list-style: square;
+    padding-left: 20px;
+}
+
+.experience li {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+/* Skills Section */
+.skills {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.skillhead {
+    font-size: 30px;
+    font-weight: bold;
+    color: blueviolet;
+    margin-bottom: 20px;
+}
+
+.skillcontainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.skill {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f8f8f8;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.skill:hover {
+    transform: scale(1.05);
+}
+
+.icon {
+    font-size: 30px;
+    color: blueviolet;
+}
+
+.type {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skillcontainer {
+        grid-template-columns: 1fr;
+    }
+}
